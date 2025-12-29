@@ -1,0 +1,22 @@
+# Keil MDK 工程
+*.uvoptx
+*.uvguix.*
+*.axf
+*.crf
+*.d
+*.dep
+*.elf
+*.iex
+*.lnp
+*.lst
+*.map
+*.o
+*.sct
+Objects/
+Listings/
+RTE/
+Debug/
+Release/
+*.bak
+*~
+JLinkLog.txt
